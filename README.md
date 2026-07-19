@@ -62,4 +62,4 @@ Currently focused on: **LLM integration · RAG systems · Agentic workflows · A
 
 - LinkedIn: [linkedin.com/in/harsha](https://linkedin.com/in/harsha)
 - Email: harshashetty67@gmail.com
-- Open to: **Full Stack / AI Engineer roles in UAE 🇦🇪 · Remote (US/EU) · Nordic region 🇳🇴🇩🇰**
+- Open to: **Full Stack / AI Engineer roles in UAE 🇦🇪 · Remote (US/EU) · Nordic region 🇳🇴 🇩🇰**
