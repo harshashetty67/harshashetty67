@@ -17,7 +17,7 @@ Currently focused on: **LLM integration · RAG systems · Agentic workflows · A
 - Azure (AZ-204 certified) · Docker · Kubernetes · Azure DevOps (AZ-400 certified) · CI/CD · Ansible
 
 **AI & LLM**
-- LangChain · Groq AI · Google Gemini · Vector DBs (LanceDB) · RAG pipelines · Prompt engineering · Anthropic SDK
+- Groq AI · Google Gemini · Vector DBs (LanceDB) · RAG pipelines · Prompt engineering 
 
 **Databases**
 - SQL Server · MongoDB · Supabase
@@ -62,4 +62,4 @@ Currently focused on: **LLM integration · RAG systems · Agentic workflows · A
 
 - LinkedIn: [linkedin.com/in/harsha](https://linkedin.com/in/harsha)
 - Email: harshashetty67@gmail.com
-- Open to: **Full Stack / AI Engineer roles in UAE 🇦🇪 · Remote (US/EU) · Nordic region 🇳🇴 🇩🇰**
+- Open to: **Full Stack / AI Engineer onsite roles in UAE 🇦🇪  ·  Remote Full Stack / Software Dev roles in US/EU or Nordic region 🇳🇴 🇩🇰**
